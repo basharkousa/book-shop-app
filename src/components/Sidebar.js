@@ -1,4 +1,3 @@
-// src/components/Sidebar.jsx
 
 export default function Sidebar({
                                     searchTerm, onSearchChange, categories, selectedCategory,
@@ -24,8 +23,7 @@ export default function Sidebar({
                 <ul className="category-list">
                     {categories.map((cat) => (
                         <li key={cat}>
-                            <button
-                                className={
+                            <button className={
                                     cat === selectedCategory
                                         ? "category-btn active"
                                         : "category-btn"

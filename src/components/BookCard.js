@@ -1,4 +1,3 @@
-// src/components/BookCard.jsx
 
 export default function BookCard({ book }) {
     return (

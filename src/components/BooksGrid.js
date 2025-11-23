@@ -1,4 +1,3 @@
-// src/components/BooksGrid.jsx
 import BookCard from "./BookCard";
 
 export default function BooksGrid({ books }) {
